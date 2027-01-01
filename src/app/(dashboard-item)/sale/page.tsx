@@ -739,7 +739,6 @@ useEffect(() => {
           </div>
         </div>
       </div>
-      
       <div className="flex flex-col md:flex-row justify-between">
         <div className="flex w-full justify-center p-5">
           <div className="card shadow shadow-slate-500 max-w-lg gap-3 p-2">
