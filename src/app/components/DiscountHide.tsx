@@ -36,7 +36,7 @@ const DiscountHide = () => {
             <div className="flex">
                 <label className="form-control w-full max-w-xs">
                     <div className="label">
-                        <span className="label-text-alt">{status ? "HIDE" : "SHOW"}</span>
+                        <span className="label-text-alt">{status ? "DISCOUNT HIDE" : "DISCOUNT SHOW"}</span>
                     </div>
                     <input type="checkbox" checked={status} onChange={handleToggleChange} className="toggle toggle-lg toggle-success" />
                 </label>

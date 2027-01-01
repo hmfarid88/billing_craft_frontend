@@ -7,6 +7,7 @@ import DiscountHide from '@/app/components/DiscountHide'
 import ExpenseEdit from '@/app/components/ExpenseEdit'
 import InvoiceNote from '@/app/components/InvoiceNote'
 import OfficePayEdit from '@/app/components/OfficePayEdit'
+import PriceEditShowHide from '@/app/components/PriceEditShowHide'
 import ProductEdit from '@/app/components/ProductEdit'
 import PurchaseReturn from '@/app/components/PurchaseReturn'
 import SaleInfoEdit from '@/app/components/SaleInfoEdit'
@@ -308,15 +309,19 @@ const Page = () => {
                                 <input type="checkbox" className="peer" />
 
                                 <div className="collapse-title text-xs sm:text-sm font-medium px-4 sm:px-6">
-                                    DISCOUNT SETTING
+                                    DISCOUNT & PRICE EDIT SETTING
                                 </div>
 
                                 <div className="collapse-content px-2 sm:px-4">
-                                    <DiscountHide />
+                                    <div className="flex gap-24">
+                                         <DiscountHide />  <PriceEditShowHide />
+                                       
+                                    </div>
+
                                 </div>
                             </div>
 
-                             <div className="collapse collapse-arrow bg-base-200">
+                            <div className="collapse collapse-arrow bg-base-200">
                                 <input type="checkbox" className="peer" />
 
                                 <div className="collapse-title text-xs sm:text-sm font-medium px-4 sm:px-6">

@@ -119,6 +119,16 @@ useEffect(() => {
     dispatch(deleteProduct(id));
   };
 
+ const [mrpEditStatus, setStatus] = useState();
+    useEffect(() => {
+        fetch(`${apiBaseUrl}/discount/price-status?username=${username}`)
+            .then((res) => res.json())
+            .then((data) => {
+                setStatus(data.status);
+
+            })
+            .catch((err) => console.error("Error fetching status:", err));
+    }, [apiBaseUrl, username]);
 
   const handleUpdateDiscount = (id: any) => {
     dispatch(updateDiscount({ id, discount: disValue }));
@@ -685,6 +695,7 @@ useEffect(() => {
                         name="sprice"
                         value={sprice[p.id] !== undefined ? sprice[p.id] : p.sprice}
                         onChange={(e) => dispatch(updateSprice({ id: p.id, sprice: parseFloat(e.target.value) || 0 }))}
+                        disabled={mrpEditStatus === "false"}
                         className="bg-base-100 w-20 input input-xs input-bordered border-slate-700"
                       />
                     </td>
